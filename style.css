@@ -1,0 +1,35 @@
+body {
+  background-color: rgb(173, 183, 230);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+}
+
+p {
+  color: #333;
+  font-size: 18px;
+}
+<head>
+  <style>
+    .menu-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 30px;
+      cursor: pointer;
+    }
+
+    /* Add these rules to hide unwanted dots */
+    ul, li {
+      list-style: none;
+    }
+
+    *::before,
+    *::after {
+      content: none !important;
+    }
+  </style>
+</head>
